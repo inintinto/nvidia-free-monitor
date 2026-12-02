@@ -1,0 +1,8 @@
+{
+  "model_id": "meta/llama-3.1-405b-instruct",
+  "source_url": "https://build.nvidia.com/meta/llama-3.1-405b-instruct",
+  "fetched_at": "2026-12-02T01:28:04.485587+00:00",
+  "sha256": "18e95eff7d4e43aba7defb146b5262f6eebcbfd744e906a26948c6632ef56c09",
+  "content_length": 72000,
+  "format_version": "1.0"
+}
