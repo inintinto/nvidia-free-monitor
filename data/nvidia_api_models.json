@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-25T01:36:25.892322+00:00",
+  "checked_at": "2026-12-03T13:22:17.186708+00:00",
   "source": "https://integrate.api.nvidia.com/v1/models",
-  "model_count": 30,
+  "model_count": 31,
   "models": [
     {
       "id": "bigcode/starcoder2-15b",
@@ -146,6 +146,11 @@
     {
       "id": "stepfun-ai/step-5-preview",
       "owned_by": "stepfun-ai",
+      "created": 735790403
+    },
+    {
+      "id": "thinkingmachines/inkling-2-small",
+      "owned_by": "thinkingmachines",
       "created": 735790403
     },
     {
