@@ -1,6 +1,6 @@
 {
   "version": "3.1",
-  "updated_at": "2026-12-02T01:28:05.036836+00:00",
+  "updated_at": "2026-12-03T06:28:27.116905+00:00",
   "models": {
     "deepseek-ai/deepseek-v4-flash-0731": {
       "model_id": "deepseek-ai/deepseek-v4-flash-0731",
@@ -81,7 +81,7 @@
           "links.documentation": "NVIDIA Build"
         },
         "confidence": "high",
-        "last_verified": "2026-12-02T01:28:05.042666+00:00"
+        "last_verified": "2026-12-03T06:28:27.121845+00:00"
       }
     },
     "deepseek-ai/deepseek-coder-6.7b-instruct": {
@@ -160,7 +160,7 @@
           "architecture.total_parameters": "NVIDIA Build"
         },
         "confidence": "high",
-        "last_verified": "2026-12-02T01:28:05.042590+00:00"
+        "last_verified": "2026-12-03T06:28:27.121793+00:00"
       }
     },
     "meta/llama-3.3-70b-instruct": {
@@ -239,7 +239,7 @@
           "architecture.total_parameters": "NVIDIA Build"
         },
         "confidence": "high",
-        "last_verified": "2026-12-02T01:28:05.042954+00:00"
+        "last_verified": "2026-12-03T06:28:27.122034+00:00"
       }
     },
     "meta/llama-3.1-405b-instruct": {
@@ -318,7 +318,7 @@
           "architecture.total_parameters": "NVIDIA Build"
         },
         "confidence": "high",
-        "last_verified": "2026-12-02T01:28:05.042881+00:00"
+        "last_verified": "2026-12-03T06:28:27.121988+00:00"
       }
     },
     "nvidia/nemotron-4-340b-instruct": {
@@ -398,7 +398,7 @@
           "architecture.total_parameters": "NVIDIA Build"
         },
         "confidence": "high",
-        "last_verified": "2026-12-02T01:28:05.043038+00:00"
+        "last_verified": "2026-12-03T06:28:27.122074+00:00"
       }
     },
     "google/gemma-2-27b-it": {
@@ -478,7 +478,7 @@
           "architecture.total_parameters": "NVIDIA Build"
         },
         "confidence": "high",
-        "last_verified": "2026-12-02T01:28:05.042813+00:00"
+        "last_verified": "2026-12-03T06:28:27.121944+00:00"
       }
     },
     "01-ai/yi-large": {
@@ -554,7 +554,7 @@
           "links.documentation": "NVIDIA Build"
         },
         "confidence": "high",
-        "last_verified": "2026-12-02T01:28:05.042390+00:00"
+        "last_verified": "2026-12-03T06:28:27.121622+00:00"
       }
     },
     "baai/bge-m3": {
@@ -636,7 +636,7 @@
           "links.documentation": "NVIDIA Build"
         },
         "confidence": "high",
-        "last_verified": "2026-12-02T01:28:05.042500+00:00"
+        "last_verified": "2026-12-03T06:28:27.121730+00:00"
       }
     },
     "deepseek-ai/deepseek-v4-pro-0813": {
@@ -672,7 +672,7 @@
       "links": {
         "nvidia": "https://build.nvidia.com/deepseek-ai/deepseek-v4-pro-0813",
         "official": null,
-        "documentation": "https://docs.api.nvidia.com/nim/reference/deepseek-ai-deepseek-v4-pro-0813",
+        "documentation": "https://docs.api.nvidia.com/nim/reference/models-1).\\\\n",
         "model_card": null
       },
       "source_metadata": {
@@ -690,7 +690,7 @@
           "lifecycle.availability": "NVIDIA Build"
         },
         "confidence": "high",
-        "last_verified": "2026-12-02T01:28:05.042738+00:00"
+        "last_verified": "2026-12-03T06:28:27.121894+00:00"
       },
       "slug": "deepseek-v4-pro-0813",
       "aliases": [],

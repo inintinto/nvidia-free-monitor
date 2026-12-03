@@ -1,0 +1,8 @@
+{
+  "model_id": "01-ai/yi-large",
+  "source_url": "https://build.nvidia.com/01-ai/yi-large",
+  "fetched_at": "2026-12-03T06:28:24.360430+00:00",
+  "sha256": "94b1c1bb3cbebe8ff45a5f7afca63709fdf16cb7ceb55727039c92826789edff",
+  "content_length": 92652,
+  "format_version": "1.0"
+}
