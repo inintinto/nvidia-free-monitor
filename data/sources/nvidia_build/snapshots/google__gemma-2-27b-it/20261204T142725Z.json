@@ -1,0 +1,8 @@
+{
+  "model_id": "google/gemma-2-27b-it",
+  "source_url": "https://build.nvidia.com/google/gemma-2-27b-it",
+  "fetched_at": "2026-12-04T14:27:25.237971+00:00",
+  "sha256": "57147883f1a3c59391b718cc84fe8f58c0ddf78232f33b049b9c3da795b8ba0c",
+  "content_length": 265953,
+  "format_version": "1.0"
+}
