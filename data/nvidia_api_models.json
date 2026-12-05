@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-03T13:22:17.186708+00:00",
+  "checked_at": "2026-12-05T22:50:58.450011+00:00",
   "source": "https://integrate.api.nvidia.com/v1/models",
-  "model_count": 31,
+  "model_count": 32,
   "models": [
     {
       "id": "bigcode/starcoder2-15b",
@@ -131,6 +131,11 @@
     {
       "id": "nvidia/riva-translate-4b-instruct-v2",
       "owned_by": "nvidia",
+      "created": 735790403
+    },
+    {
+      "id": "perplexity-ai/pplx-decider-v1.3",
+      "owned_by": "perplexity-ai",
       "created": 735790403
     },
     {
