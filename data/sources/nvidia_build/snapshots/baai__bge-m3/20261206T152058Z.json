@@ -1,0 +1,8 @@
+{
+  "model_id": "baai/bge-m3",
+  "source_url": "https://build.nvidia.com/baai/bge-m3",
+  "fetched_at": "2026-12-06T15:20:58.342011+00:00",
+  "sha256": "05b54600a90771bccf087d8f8ee5b3cffb854616b95464ffa05a51082b5d166b",
+  "content_length": 170715,
+  "format_version": "1.0"
+}
