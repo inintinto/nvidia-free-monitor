@@ -1,0 +1,8 @@
+{
+  "model_id": "deepseek-ai/deepseek-coder-6.7b-instruct",
+  "source_url": "https://build.nvidia.com/deepseek-ai/deepseek-coder-6.7b-instruct",
+  "fetched_at": "2026-12-09T20:06:52.635692+00:00",
+  "sha256": "031e0af2fa963dae4e09e56590ecf542dd5749313e38f6f9d5dc923c9fdfa629",
+  "content_length": 72064,
+  "format_version": "1.0"
+}

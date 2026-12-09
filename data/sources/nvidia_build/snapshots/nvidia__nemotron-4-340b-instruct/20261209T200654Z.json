@@ -1,0 +1,8 @@
+{
+  "model_id": "nvidia/nemotron-4-340b-instruct",
+  "source_url": "https://build.nvidia.com/nvidia/nemotron-4-340b-instruct",
+  "fetched_at": "2026-12-09T20:06:54.872969+00:00",
+  "sha256": "b43d11328db917fe0fb7f96f8d6a40a23cdf2c5d0a20326f4e0caab2c1f2477c",
+  "content_length": 92967,
+  "format_version": "1.0"
+}
