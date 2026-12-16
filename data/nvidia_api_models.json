@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-15T07:58:26.771048+00:00",
+  "checked_at": "2026-12-16T03:43:21.064995+00:00",
   "source": "https://integrate.api.nvidia.com/v1/models",
-  "model_count": 34,
+  "model_count": 33,
   "models": [
     {
       "id": "bigcode/starcoder2-15b",
@@ -26,11 +26,6 @@
     {
       "id": "minimaxai/minimax-m3.1-flash",
       "owned_by": "minimaxai",
-      "created": 735790403
-    },
-    {
-      "id": "mistralai/mistral-large-4-1t-a52b",
-      "owned_by": "mistralai",
       "created": 735790403
     },
     {
@@ -94,7 +89,7 @@
       "created": 735790403
     },
     {
-      "id": "nvidia/nemotron-3.5-content-safety",
+      "id": "nvidia/nemotron-3.5-decision-8b",
       "owned_by": "nvidia",
       "created": 735790403
     },
